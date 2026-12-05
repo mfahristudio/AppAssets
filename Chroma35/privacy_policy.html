@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Chroma35: Film Camera</title>
+    <style>
+        :root {
+            --bg: #121214;
+            --card: #1b1c1f;
+            --border: #2e3036;
+            --text: #e6e8ec;
+            --muted: #a5aab2;
+            --accent: #f5a623;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 32px 16px;
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 36px 32px;
+        }
+        .badge {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #1a1200;
+            font-weight: 700;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+        }
+        h1 {
+            margin: 0 0 8px 0;
+            font-size: 28px;
+            line-height: 1.25;
+        }
+        .meta {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 28px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid var(--border);
+        }
+        h2 {
+            color: var(--accent);
+            font-size: 18px;
+            margin-top: 28px;
+            margin-bottom: 10px;
+        }
+        p, li {
+            color: var(--text);
+            font-size: 15px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 24px 18px;
+            }
+            h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+<body>
+<main class="container">
+    <div class="badge">Chroma35: Film Camera</div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+        <strong>Developer:</strong> M.Fahri Studio<br>
+        <strong>Application:</strong> Chroma35: Film Camera (<code>com.camera.chroma35</code>)<br>
+        <strong>Effective Date:</strong> December 5, 2026
+    </div>
+
+    <p>
+        M.Fahri Studio built <strong>Chroma35: Film Camera</strong> as an offline-first analog film photography application.
+        Your privacy is fundamental to how the app is engineered. This Privacy Policy explains what information the app
+        accesses on your device, how it is used, and how your photos and preferences remain under your control.
+    </p>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <p>
+        Chroma35: Film Camera does <strong>not</strong> require account registration, does <strong>not</strong> collect personal
+        information, does <strong>not</strong> include third-party advertising or analytics tracking SDKs, and does
+        <strong>not</strong> upload your photos, camera feed, EXIF metadata, or settings to any external server.
+    </p>
+
+    <h2>2. On-Device Image Processing</h2>
+    <p>
+        All camera previews, 3D LUT film simulations, film grain, dynamic range tone mapping, halation, light leaks,
+        vignetting, white balance adjustments, double exposures, and film borders are processed 100% locally on your
+        device using Android CameraX and OpenGL ES. No images or video frames ever leave your device through the app.
+    </p>
+
+    <h2>3. Device Permissions and How They Are Used</h2>
+    <p>The app requests only the permissions required to operate core camera and gallery features:</p>
+    <ul>
+        <li>
+            <strong>Camera (<code>CAMERA</code>):</strong> Required to display the live viewfinder preview, adjust focus
+            and exposure, control the flash, and capture photographs.
+        </li>
+        <li>
+            <strong>Media / Storage Access (<code>READ_MEDIA_IMAGES</code>, and <code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code> on older Android versions):</strong>
+            Used solely to save captured photos to your device's <code>DCIM/Chroma35</code> directory and display your
+            saved Chroma35 photos inside the built-in Film Roll Gallery.
+        </li>
+    </ul>
+
+    <h2>4. Local Preferences Storage</h2>
+    <p>
+        Your selected camera preferences (such as active film LUT, grain level, dynamic range, aspect ratio, grid toggle,
+        and custom Film Recipes R1-R6) are stored locally on your device using Android SharedPreferences. Uninstalling
+        the application or clearing app storage removes these preferences. Photos saved in <code>DCIM/Chroma35</code>
+        remain in your device gallery until you choose to delete them.
+    </p>
+
+    <h2>5. Third-Party Sharing</h2>
+    <p>
+        Because we do not collect any personal data or telemetry, we do not sell, rent, or share any user data with
+        third parties. When you explicitly tap the <strong>Share</strong> button in the in-app gallery, Android's
+        standard share sheet lets you choose another installed app to send your selected photograph.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+        Chroma35: Film Camera does not knowingly collect any personal information from anyone, including children under
+        the age of 13.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+        M.Fahri Studio may update this Privacy Policy from time to time to reflect app updates or legal requirements.
+        Any changes will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+        If you have any questions or concerns about this Privacy Policy or Chroma35: Film Camera, please contact:
+    </p>
+    <p>
+        <strong>Developer:</strong> M.Fahri Studio<br>
+        <strong>Email:</strong> <a href="mailto:fahri.mohammad@gmail.com">fahri.mohammad@gmail.com</a>
+    </p>
+
+    <footer>
+        &copy; 2026 M.Fahri Studio. All rights reserved.
+    </footer>
+</main>
+</body>
+</html>
