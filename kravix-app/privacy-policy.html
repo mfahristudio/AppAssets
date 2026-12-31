@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Kravix</title>
+  <style>
+    :root {
+      --bg:       #0d0f14;
+      --surface:  #15181f;
+      --surface2: #1c2029;
+      --accent:   #4f8ef7;
+      --accent2:  #38c9a8;
+      --text:     #e4e8f0;
+      --muted:    #8a95ab;
+      --border:   #252b38;
+      --radius:   12px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Navbar ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(13, 15, 20, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 17px;
+      color: var(--text);
+    }
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); text-decoration: none; }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #1a2236 0%, #0f1520 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 52px 24px 44px;
+      text-align: center;
+    }
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 6px 18px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .logo-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent2);
+    }
+    header h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    header h1 span { color: var(--accent); }
+    header p.subtitle { color: var(--muted); font-size: 15px; }
+
+    /* ── Layout ── */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 44px 24px 88px;
+    }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .meta-pill {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      flex: 1 1 180px;
+    }
+    .meta-pill strong { display: block; color: var(--text); margin-bottom: 2px; }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      margin-bottom: 20px;
+    }
+    section h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    section h3 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 18px 0 8px;
+    }
+    section p { color: #b0bbd1; margin-bottom: 12px; }
+    section p:last-child { margin-bottom: 0; }
+    section ul { padding-left: 20px; color: #b0bbd1; margin-bottom: 12px; }
+    section li { margin-bottom: 6px; }
+    code {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 13px;
+      color: var(--accent2);
+    }
+
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+    .perm-table th {
+      text-align: left;
+      padding: 10px 14px;
+      background: var(--surface2);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      border-bottom: 1px solid var(--border);
+    }
+    .perm-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: #b0bbd1;
+    }
+    .perm-table td:first-child {
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      color: var(--accent2);
+    }
+    .perm-table tr:last-child td { border-bottom: none; }
+
+    .callout {
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .callout.info { background: rgba(79,142,247,.1); border: 1px solid rgba(79,142,247,.25); color: #cbd8f5; }
+    .callout.warn { background: rgba(255,170,0,.08); border: 1px solid rgba(255,170,0,.22); color: #f1dca7; }
+    .callout.success { background: rgba(56,201,168,.08); border: 1px solid rgba(56,201,168,.22); color: #c4efe5; }
+
+    .tag {
+      display: inline-block;
+      background: rgba(79,142,247,.15);
+      color: var(--accent);
+      border: 1px solid rgba(79,142,247,.3);
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      padding: 2px 8px;
+      text-transform: uppercase;
+    }
+    .tag.green {
+      background: rgba(56,201,168,.15);
+      color: var(--accent2);
+      border-color: rgba(56,201,168,.3);
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 640px) {
+      section { padding: 22px 18px; }
+      .perm-table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span>Kravix</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html" class="active">Privacy Policy</a>
+        <a href="term-services.html">Terms of Service</a>
+        <a href="mailto:fahri.mohammad@gmail.com">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="logo-badge">
+      <span class="logo-dot"></span>
+      M.Fahri Studio
+    </div>
+    <h1><span>Kravix</span> Privacy Policy</h1>
+    <p class="subtitle">Last updated: December 31, 2026 &nbsp;·&nbsp; Effective immediately</p>
+  </header>
+
+  <main>
+
+    <div class="meta-bar">
+      <div class="meta-pill"><strong>Developer</strong>M.Fahri Studio</div>
+      <div class="meta-pill"><strong>Contact</strong>fahri.mohammad@gmail.com</div>
+      <div class="meta-pill"><strong>Jurisdiction</strong>Indonesia</div>
+      <div class="meta-pill"><strong>Application</strong>Kravix (Android)</div>
+    </div>
+
+    <section>
+      <h2><span>1.</span> Introduction</h2>
+      <p>
+        This Privacy Policy explains how <strong>M.Fahri Studio</strong> ("we", "our", or "us")
+        handles information when you use the <strong>Kravix</strong> Android application ("App").
+      </p>
+      <p>
+        Kravix is a camera tethering companion app for photographers, photo booth operators, and
+        event professionals. It transfers photos from connected cameras or local sources to your
+        Android device, processes them locally, and optionally uploads them to <strong>your own
+        Google Drive</strong> or a <strong>server you configure</strong>.
+      </p>
+      <div class="callout success">
+        <div>
+          <strong>Our core commitment:</strong> M.Fahri Studio does not operate a cloud database
+          to collect, view, or sell your personal data or photographs. Your photos stay on your
+          device, in your own Google Drive account, or on a server that you choose.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span>2.</span> Data We Do NOT Collect</h2>
+      <p>M.Fahri Studio does <strong>not</strong> collect, store on our servers, or sell:</p>
+      <ul>
+        <li>Your photographs, RAW files, or EXIF metadata</li>
+        <li>Device advertising IDs, IMEI, or location data (GPS)</li>
+        <li>Usage analytics, behavioral tracking, or advertising profiles — <em>Kravix contains no ads</em></li>
+        <li>Your phone contacts list</li>
+        <li>Your Google password or OAuth credentials on our servers</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span>3.</span> Data Processed Locally on Your Device</h2>
+      <h3>3.1 Camera &amp; Imported Photos</h3>
+      <p>
+        Kravix supports four photo synchronization modes: <strong>USB Host (PTP/MTP)</strong>,
+        <strong>Phone Gallery Auto Import</strong> (filtering images with camera EXIF metadata),
+        <strong>OTG USB Folder Sync</strong> (via Android Storage Access Framework), and
+        <strong>Wireless Camera HTTP Polling</strong>.
+      </p>
+      <p>
+        JPEG and RAW files (such as <code>.cr2</code>, <code>.cr3</code>, <code>.nef</code>,
+        <code>.nrw</code>, <code>.arw</code>, <code>.raf</code>, <code>.orf</code>, <code>.rw2</code>,
+        <code>.dng</code>) are saved locally into <code>DCIM/Kravix/&lt;sessionId&gt;</code>.
+        EXIF orientation correction, 3D <code>.cube</code> LUT color grading, watermark overlays,
+        and portrait/landscape framing are performed entirely <strong>on your device</strong>.
+      </p>
+
+      <h3>3.2 App Settings &amp; Preferences</h3>
+      <p>
+        Settings such as active session ID, file naming preferences, watermark/frame/LUT URIs,
+        custom server IP/port/API key, Google Drive destination folder ID/name, and last-used
+        WhatsApp phone number are stored locally in Android's private <code>SharedPreferences</code>.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>4.</span> Google Drive Integration (OAuth 2.0)</h2>
+      <p>
+        Kravix offers an optional feature to automatically upload captured JPEG and/or RAW photos
+        directly to a folder in <strong>your own Google Drive account</strong>.
+      </p>
+      <ul>
+        <li>
+          <strong>OAuth Scope Used:</strong>
+          <code>https://www.googleapis.com/auth/drive.file</code> (non-sensitive, least-privilege scope).
+          This grants Kravix access <strong>only</strong> to files and folders that Kravix itself
+          creates or that you explicitly select — Kravix cannot read or modify unrelated files in your Drive.
+        </li>
+        <li>
+          <strong>Google Data Accessed:</strong>
+          Your Google account email address (fetched via <code>drive/v3/about</code> solely to
+          display which account is connected in Settings) and the Google Drive folder metadata you
+          choose or create.
+        </li>
+        <li>
+          <strong>Where Photos Go:</strong>
+          Directly from your Android device to <strong>your own Google Drive</strong> over HTTPS
+          using Google Drive REST API v3. M.Fahri Studio never intercepts, stores, or views your
+          photos or Drive tokens.
+        </li>
+        <li>
+          <strong>Token Handling:</strong>
+          OAuth access tokens are obtained securely via Google Play Services
+          (<code>AuthorizationClient</code>) and cached temporarily only in app memory for uploading.
+          Your Google password is never seen or stored by Kravix.
+        </li>
+        <li>
+          <strong>How to Revoke Access:</strong>
+          You can disconnect at any time inside the app via <strong>Settings → Google Drive → Putuskan</strong>,
+          or revoke Kravix's access directly in your Google Account settings at
+          <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.
+        </li>
+      </ul>
+      <div class="callout info">
+        <div>
+          <strong>Google API Services User Data Policy — Limited Use Disclosure:</strong>
+          Kravix's use and transfer to any other app of information received from Google APIs will
+          adhere to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+          including the <strong>Limited Use</strong> requirements. Google user data is used strictly
+          to provide the user-facing Google Drive upload feature and is never used for advertising,
+          data brokering, or training AI/ML models.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span>5.</span> Optional Self-Hosted Server Upload</h2>
+      <p>
+        Kravix also includes an optional feature to upload photos to a server endpoint configured
+        entirely by you (IP address, port, and optional API key). M.Fahri Studio does not own,
+        operate, or have access to any server you configure.
+      </p>
+      <div class="callout warn">
+        <div>
+          If you configure an external or third-party server, please ensure you trust that server
+          and review its own privacy policy. We recommend using HTTPS whenever supported by your server.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span>6.</span> Android Permissions Explained</h2>
+      <table class="perm-table">
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose</th>
+            <th>Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>android.hardware.usb.host</td>
+            <td>Detects and communicates with cameras connected via USB using PTP/MTP.</td>
+            <td><span class="tag">Required</span></td>
+          </tr>
+          <tr>
+            <td>INTERNET<br>ACCESS_NETWORK_STATE</td>
+            <td>Enables optional uploads to Google Drive or your configured server, and wireless camera polling.</td>
+            <td><span class="tag">Required</span></td>
+          </tr>
+          <tr>
+            <td>CHANGE_NETWORK_STATE<br>CHANGE_WIFI_STATE<br>CHANGE_WIFI_MULTICAST_STATE</td>
+            <td>Supports local network camera discovery (SSDP/mDNS) and wireless camera connections.</td>
+            <td><span class="tag green">Optional Feature</span></td>
+          </tr>
+          <tr>
+            <td>FOREGROUND_SERVICE<br>FOREGROUND_SERVICE_CONNECTED_DEVICE</td>
+            <td>Maintains stable camera sync/USB-PTP transfer while Kravix runs in the background.</td>
+            <td><span class="tag">Required</span></td>
+          </tr>
+          <tr>
+            <td>POST_NOTIFICATIONS</td>
+            <td>Displays the persistent sync service notification and photo import updates.</td>
+            <td><span class="tag">Required</span></td>
+          </tr>
+          <tr>
+            <td>READ_MEDIA_IMAGES<br>READ / WRITE_EXTERNAL_STORAGE</td>
+            <td>Saves photos to <code>DCIM/Kravix</code>, displays session galleries, and supports optional Gallery Auto Import. Legacy storage permissions apply only to Android 12 and below.</td>
+            <td><span class="tag">Required</span></td>
+          </tr>
+          <tr>
+            <td>READ_CONTACTS</td>
+            <td>Lets you pick a single phone number when sharing photos via WhatsApp. Contacts are never uploaded or stored in bulk.</td>
+            <td><span class="tag green">Optional</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2><span>7.</span> Third-Party Libraries &amp; Services</h2>
+      <ul>
+        <li><strong>Google Play Services Auth</strong> — Official OAuth 2.0 authorization for Google Drive (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>).</li>
+        <li><strong>Glide</strong> — On-device image loading and thumbnail caching.</li>
+        <li><strong>OkHttp</strong> — HTTP client used solely for Google Drive API requests and your user-configured server uploads.</li>
+        <li><strong>WhatsApp (via Android Intent)</strong> — Optional sharing directly to the WhatsApp app installed on your device.</li>
+      </ul>
+      <p>Kravix contains <strong>no advertising SDKs</strong> and no third-party analytics SDKs.</p>
+    </section>
+
+    <section>
+      <h2><span>8.</span> Data Security &amp; Retention</h2>
+      <ul>
+        <li>Local photos remain on your device until you delete them via the gallery or file manager.</li>
+        <li>Google Drive uploads remain in your Google Drive account under your full control.</li>
+        <li>App settings are stored in private Android <code>SharedPreferences</code> and can be erased anytime via <em>Settings → Apps → Kravix → Clear Data</em>.</li>
+        <li>Google Drive traffic always uses encrypted HTTPS connections.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span>9.</span> Children's Privacy</h2>
+      <p>
+        Kravix is not directed at children under 13 and does not knowingly collect personal
+        information from children. If you believe a child has submitted personal data, please
+        contact us at <a href="mailto:fahri.mohammad@gmail.com">fahri.mohammad@gmail.com</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>10.</span> Your Rights &amp; Applicable Law</h2>
+      <p>
+        Because M.Fahri Studio does not maintain a centralized database of your personal data or
+        photos, you retain direct control to view, export, delete, or revoke permissions for all
+        data on your device and in your Google Drive account at any time.
+      </p>
+      <p>
+        This policy is written with transparency in accordance with <strong>Indonesian Law No. 27
+        of 2022 on Personal Data Protection (UU PDP)</strong> and applicable international privacy
+        standards.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>11.</span> Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy when new features are introduced. Updates will be posted
+        on this page with a revised "Last updated" date. Continued use of Kravix after changes are
+        posted indicates acceptance of the updated policy.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>12.</span> Contact Us</h2>
+      <ul>
+        <li><strong>Developer:</strong> M.Fahri Studio</li>
+        <li><strong>Email:</strong> <a href="mailto:fahri.mohammad@gmail.com">fahri.mohammad@gmail.com</a></li>
+        <li><strong>App:</strong> Kravix (Android)</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="term-services.html">Terms of Service</a>
+      <a href="mailto:fahri.mohammad@gmail.com">fahri.mohammad@gmail.com</a>
+    </div>
+    <p>&copy; 2026 M.Fahri Studio &middot; Kravix &middot; All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

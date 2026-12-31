@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service – Kravix</title>
+  <style>
+    :root {
+      --bg:       #0d0f14;
+      --surface:  #15181f;
+      --surface2: #1c2029;
+      --accent:   #4f8ef7;
+      --accent2:  #38c9a8;
+      --text:     #e4e8f0;
+      --muted:    #8a95ab;
+      --border:   #252b38;
+      --radius:   12px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Navbar ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(13, 15, 20, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 17px;
+      color: var(--text);
+    }
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); text-decoration: none; }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #1a2236 0%, #0f1520 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 52px 24px 44px;
+      text-align: center;
+    }
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 6px 18px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .logo-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent2);
+    }
+    header h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    header h1 span { color: var(--accent); }
+    header p.subtitle { color: var(--muted); font-size: 15px; }
+
+    /* ── Layout ── */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 44px 24px 88px;
+    }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .meta-pill {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      flex: 1 1 180px;
+    }
+    .meta-pill strong { display: block; color: var(--text); margin-bottom: 2px; }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      margin-bottom: 20px;
+    }
+    section h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    section p { color: #b0bbd1; margin-bottom: 12px; }
+    section p:last-child { margin-bottom: 0; }
+    section ul { padding-left: 20px; color: #b0bbd1; margin-bottom: 12px; }
+    section li { margin-bottom: 6px; }
+
+    .callout {
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+      background: rgba(255,170,0,.08);
+      border: 1px solid rgba(255,170,0,.22);
+      color: #f1dca7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 640px) {
+      section { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span>Kravix</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="term-services.html" class="active">Terms of Service</a>
+        <a href="mailto:fahri.mohammad@gmail.com">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="logo-badge">
+      <span class="logo-dot"></span>
+      M.Fahri Studio
+    </div>
+    <h1><span>Kravix</span> Terms of Service</h1>
+    <p class="subtitle">Last updated: December 31, 2026 &nbsp;·&nbsp; Effective immediately</p>
+  </header>
+
+  <main>
+
+    <div class="meta-bar">
+      <div class="meta-pill"><strong>Developer</strong>M.Fahri Studio</div>
+      <div class="meta-pill"><strong>Contact</strong>fahri.mohammad@gmail.com</div>
+      <div class="meta-pill"><strong>Governing Law</strong>Republic of Indonesia</div>
+      <div class="meta-pill"><strong>Application</strong>Kravix (Android)</div>
+    </div>
+
+    <section>
+      <h2><span>1.</span> Acceptance of Terms</h2>
+      <p>
+        By downloading, installing, or using the <strong>Kravix</strong> Android application ("App")
+        provided by <strong>M.Fahri Studio</strong>, you agree to be bound by these Terms of Service
+        ("Terms"). If you do not agree to these Terms, please do not use the App.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>2.</span> Description of Service</h2>
+      <p>
+        Kravix provides camera tethering, photo import, on-device image processing, gallery
+        management, and optional photo delivery tools for Android devices, including:
+      </p>
+      <ul>
+        <li>USB Host (PTP/MTP), Gallery Auto Import, OTG SD Card Folder Sync, and Wireless Camera HTTP Polling</li>
+        <li>On-device EXIF orientation correction, 3D <code>.cube</code> LUT grading, watermark overlays, and frame overlays</li>
+        <li>Optional automatic uploads to your own Google Drive account via OAuth 2.0</li>
+        <li>Optional uploads to a custom HTTP server configured by you</li>
+        <li>Direct photo sharing via Android share sheets and WhatsApp</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span>3.</span> License &amp; Acceptable Use</h2>
+      <p>
+        M.Fahri Studio grants you a limited, non-exclusive, non-transferable, revocable license to
+        use Kravix on Android devices you own or control for lawful personal or commercial
+        photography workflows.
+      </p>
+      <p>You agree <strong>not</strong> to:</p>
+      <ul>
+        <li>Reverse engineer, decompile, or redistribute modified copies of the App without permission</li>
+        <li>Use the App to violate any applicable laws, privacy rights, or intellectual property rights</li>
+        <li>Upload, share, or distribute illegal or unauthorized content using the App's sharing or upload features</li>
+        <li>Attempt to abuse or circumvent Google APIs, third-party services, or network security controls</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span>4.</span> User Content &amp; Ownership</h2>
+      <p>
+        You retain <strong>100% ownership</strong> of all photographs, RAW files, watermarks,
+        frames, and LUT files that you import, process, store, or upload using Kravix. M.Fahri
+        Studio claims no ownership rights over your content.
+      </p>
+      <p>
+        You are solely responsible for obtaining any necessary model releases, client permissions,
+        or copyright authorizations for photographs you capture, watermark, share, or upload.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>5.</span> Third-Party Services</h2>
+      <p>
+        Certain features interact with third-party platforms that are governed by their own terms
+        and privacy policies:
+      </p>
+      <ul>
+        <li><strong>Google Drive &amp; Google Account</strong> — governed by Google's <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms of Service</a>. You are responsible for maintaining your own Google Drive storage quota and managing access permissions.</li>
+        <li><strong>WhatsApp</strong> — governed by WhatsApp's terms when you choose to share photos to clients.</li>
+        <li><strong>User-Configured Servers</strong> — you are solely responsible for the security, uptime, legality, and privacy compliance of any custom server endpoint you connect to Kravix.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span>6.</span> Hardware Compatibility &amp; Backup Responsibility</h2>
+      <p>
+        Camera tethering compatibility depends on camera model, firmware, USB cable/adapter quality,
+        Android device hardware, and network conditions.
+      </p>
+      <div class="callout">
+        <strong>Important for Live Events:</strong> Always keep a primary backup of your photos on
+        your camera's SD/memory card. Do not rely solely on tethered transfer, mobile storage, or
+        automatic cloud upload as your only copy during paid or critical shoots.
+      </div>
+    </section>
+
+    <section>
+      <h2><span>7.</span> Disclaimer of Warranties</h2>
+      <p>
+        Kravix is provided on an <strong>"as is"</strong> and <strong>"as available"</strong> basis
+        without warranties of any kind, whether express or implied, including merchantability,
+        fitness for a particular purpose, uninterrupted operation, or error-free photo transfer.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>8.</span> Limitation of Liability</h2>
+      <p>
+        To the maximum extent permitted by applicable law, M.Fahri Studio shall not be liable for
+        any indirect, incidental, special, or consequential damages — including loss of photos,
+        data, revenue, or business opportunities — arising from your use of or inability to use
+        the App, camera disconnections, upload failures, or third-party service outages.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>9.</span> Privacy</h2>
+      <p>
+        Your use of Kravix is also governed by our <a href="privacy-policy.html">Privacy Policy</a>,
+        which describes how local data, Android permissions, and Google Drive OAuth access are handled.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>10.</span> Updates &amp; Changes to These Terms</h2>
+      <p>
+        We may update the App or these Terms from time to time. Updated Terms will be posted on
+        this page with a revised "Last updated" date. Continued use of Kravix after updates means
+        you accept the revised Terms.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>11.</span> Governing Law</h2>
+      <p>
+        These Terms are governed by and construed in accordance with the laws of the
+        <strong>Republic of Indonesia</strong>, without regard to conflict-of-law principles.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>12.</span> Contact Us</h2>
+      <p>If you have any questions about these Terms of Service, please contact:</p>
+      <ul>
+        <li><strong>Developer:</strong> M.Fahri Studio</li>
+        <li><strong>Email:</strong> <a href="mailto:fahri.mohammad@gmail.com">fahri.mohammad@gmail.com</a></li>
+        <li><strong>App:</strong> Kravix (Android)</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="term-services.html">Terms of Service</a>
+      <a href="mailto:fahri.mohammad@gmail.com">fahri.mohammad@gmail.com</a>
+    </div>
+    <p>&copy; 2026 M.Fahri Studio &middot; Kravix &middot; All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
